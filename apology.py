@@ -8,6 +8,6 @@ import time
 from collections import deque
 history = deque([start])
 for line in range(random.randint(1, MAX)): 
-    print(bridge, ' '.join(history), end="\r")
+    print(bridge, ' '.join(history), end="\r", flush=True)
     history.appendleft(repeat)
     time.sleep(SLEEP)
